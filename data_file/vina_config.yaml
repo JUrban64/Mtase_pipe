@@ -1,0 +1,6 @@
+protein: MethylT_1766_prepared.pdbqt
+protein_setup: grid.txt
+exhaustiveness: 8
+seed: 0
+n_poses: 10
+ncpu: 4

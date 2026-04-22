@@ -1,0 +1,11 @@
+script_file: /storage/brno2/home/urbany/gnina/gnina
+protein: MethylT_1766_prepared.pdbqt
+protein_setup: grid.txt
+exhaustiveness: 8
+scoring: default
+cnn_scoring: rescore
+cnn: fast
+n_poses: 20
+addH: True
+ncpu: 4
+seed: 0

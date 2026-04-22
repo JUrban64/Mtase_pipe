@@ -1,0 +1,22 @@
+# HPC outputs / logs
+*.o*
+*.e*
+
+# Generated chunks and results
+smi_chunks/
+parallel_results_/
+temp_results/
+
+# Python cache
+__pycache__/
+*.pyc
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Local env / tooling
+.venv/
+.env
+
+# Optional: large or machine-specific cache
+data_file/MTase_1766_cache/

@@ -1,4 +1,4 @@
 center: [-43, 32, -44]
 size: [15, 15, 15]
-num_walker: 25
+num_walker: 32
 receptor: MethylT_1766_prepared.pdbqt
